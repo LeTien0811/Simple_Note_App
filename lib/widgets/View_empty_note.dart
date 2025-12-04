@@ -14,7 +14,7 @@ class ViewEmptyNote extends StatelessWidget {
       width: 240, height: 240,),
           SizedBox(height: 50,),
           Text(
-            'Start Your Journey',
+            'Bắt đầu ghi chú',
             style: TextStyle(
               color: Colors.black,
               fontWeight: FontWeight.bold,
