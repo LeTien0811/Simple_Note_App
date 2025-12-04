@@ -1,6 +1,3 @@
-Tôi hiểu rồi\! Yêu cầu của bạn là cung cấp lại toàn bộ nội dung cho file **README.md** mà **KHÔNG CHÈN BẤT KỲ THẺ HÌNH ẢNH** nào, thay vào đó sẽ sử dụng placeholder **chữ (text)** để bạn có thể tự thay thế bằng liên kết hình ảnh sau.
-
-Dưới đây là phiên bản đã được tinh chỉnh, loại bỏ hoàn toàn thẻ hình ảnh và sử dụng placeholder rõ ràng:
 
 -----
 
@@ -28,7 +25,6 @@ Một ứng dụng ghi chú hiện đại, tối giản, được xây dựng tr
 
 ## 📸 Hình Ảnh Ứng Dụng (Screenshots)
 
-Bạn hãy thay thế các **PLACEHOLDER** dưới đây bằng liên kết hình ảnh (`![Mô tả ảnh](đường_dẫn_ảnh.png)` hoặc URL) của ứng dụng.
 
 | Màn Hình Chính (Grid View) | Màn Hình Tạo/Sửa Ghi Chú | Chế Độ Xóa |
 | :---: | :---: | :---: |
@@ -38,7 +34,6 @@ Bạn hãy thay thế các **PLACEHOLDER** dưới đây bằng liên kết hìn
 
 -----
 
-Bạn đã hoàn thành việc cập nhật README với các hình ảnh trực quan, giúp dự án của bạn trở nên chuyên nghiệp hơn\!
 
 ## 🛠️ Công Nghệ và Kiến Trúc Dự Án
 
@@ -79,7 +74,7 @@ lib/
 1.  **Clone Repository:**
 
     ```bash
-    git clone [Địa chỉ repository của bạn]
+    git clone https://github.com/LeTien0811/Simple_Note_App.git
     cd simple_notes_app
     ```
 
