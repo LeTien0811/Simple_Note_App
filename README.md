@@ -18,7 +18,7 @@ Một ứng dụng ghi chú hiện đại, tối giản, được xây dựng tr
 | ✅ | **Tạo/Chỉnh Sửa** | Khu vực soạn thảo không giới hạn dòng, tự động mở rộng (Text Area). |
 | ✅ | **Lưu trữ cục bộ** | Dữ liệu được quản lý hiệu quả bằng **Sqflite**, hoạt động hoàn toàn ngoại tuyến. |
 | ✅ | **Giao diện lưới** | Hiển thị ghi chú dưới dạng lưới 2 cột (**Grid View**) trực quan. |
-| ✅ | **Xóa** | Chế độ chọn nhiều mục (**Multi-select**) cho phép xóa nhiều ghi chú cùng lúc. |
+| ✅ | **Xóa** | Chế độ xóa cho phép xóa ghi chú. |
 | ✅ | **Hiệu suất** | Tận dụng **Provider** để quản lý trạng thái, đảm bảo UI mượt mà. |
 
 -----
