@@ -25,7 +25,7 @@ Một ứng dụng ghi chú hiện đại, tối giản, được xây dựng tr
 
 ## 📸 Hình Ảnh Và Video Demo Ứng Dụng (Screenshots)
 
-[![Xem video demo](assets/final_ap/home.png)](https://drive.google.com/file/d/1M6ZqDMMAPxdCcao985KOu5u2DsVWJa_L/view?usp=sharing)
+[![Xem video demo](<img src="assets/final_ap/home.png" width="400"/>)](https://drive.google.com/file/d/1M6ZqDMMAPxdCcao985KOu5u2DsVWJa_L/view?usp=sharing)
 
 | Màn Hình Chính (Grid View) | Màn Hình Tạo/Sửa Ghi Chú | Chế Độ Xóa |
 | :---: | :---: | :---: |
